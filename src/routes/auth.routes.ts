@@ -2,7 +2,7 @@ import { Router } from "express";
 import {
   kakaoLogin,
   kakaoCallback,
-  kakaoLogout,
+  logout,
 } from "@/controllers/auth.controller.js";
 
 const router = Router();
@@ -18,8 +18,8 @@ router.get("/kakao/login", kakaoLogin);
 router.get("/kakao/callback", kakaoCallback);
 
 /**
- * 카카오 로그아웃
+ * 로그아웃
  */
-router.post("/kakao/logout", kakaoLogout);
+router.post("/logout", logout);
 
 export default router;
